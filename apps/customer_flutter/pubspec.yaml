@@ -1,0 +1,32 @@
+name: sufyan_mobile_customer
+description: Customer shopping app for Sufyan Mobile, built with Flutter for iOS and Android.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.12.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.1.5
+  dio: ^5.11.1
+  supabase_flutter: ^2.18.3
+  flutter_animate: ^4.5.2
+  cached_network_image: ^4.1.1
+  skeletonizer: ^3.0.0
+  flutter_svg: ^2.5.1
+  easy_localization: ^3.0.8
+  flutter_secure_storage: ^11.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
